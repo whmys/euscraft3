@@ -2,6 +2,7 @@
 
 IP: `matcha.euscraft.ca`
 Map: `map.euscraft.ca`
+Version: `26.2 Vanilla`
 
 ## Mods
 - Chunky
