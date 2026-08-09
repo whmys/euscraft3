@@ -16,3 +16,7 @@ Map: `map.euscraft.ca`
 - Nullscape
 - Matcha Flavoured Minecraft
 - Cairn Pack 2
+
+## Conections
+- frps running on an Oracle Cloud Free Tier VPS
+- Server is running on personal machine and is routed through frps
