@@ -17,8 +17,19 @@ Version: `26.2 Vanilla`
 - Nullscape
 - Matcha Flavoured Minecraft
 - Cairn Pack 2
+- Vanilla Tweaks
+  - Armour Statues
+  - Confetti Creepers (10% chance)
+  - Custom Nether Portals
+  - Durability Ping
+  - Mini Blocks
+  - More Mob Heads
+  - Painting Picker
+  - Player Head Drops
+  - Track Raw Statistics
+  - Track Statistics
 
-## Conections
+## Connections
 - frps running on an Oracle Cloud Free Tier VPS (147.5.107.40)
 - Server is running on personal machine and is routed through frps
 - Cloudflare tunnel for bluemap
@@ -26,4 +37,4 @@ Version: `26.2 Vanilla`
 ## Services
 - frp server on oracle VPS
 - frp client on personal machine
-- TODO - minecraft server on personal machine
+- minecraft server on personal machine
