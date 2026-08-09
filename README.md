@@ -20,6 +20,7 @@ Map: `map.euscraft.ca`
 ## Conections
 - frps running on an Oracle Cloud Free Tier VPS (147.5.107.40)
 - Server is running on personal machine and is routed through frps
+- Cloudflare tunnel for bluemap
 
 ## Services
 - frp server on oracle VPS
