@@ -4,6 +4,13 @@ IP: `matcha.euscraft.ca`
 Map: `map.euscraft.ca`
 Version: `26.2 Vanilla`
 
+## Rules
+1. Be kind <3
+2. Update your nickname to something recognizable by others
+3. Mandatory cairn on all new builds
+4. No griefing, stealing, or looting other's builds
+5. You must follow rule 3 to be protected by rule 4
+
 ## Mods
 - Chunky
 - Bluemap
