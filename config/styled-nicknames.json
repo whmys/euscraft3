@@ -2,11 +2,11 @@
   "CONFIG_VERSION_DONT_TOUCH_THIS": 2,
   "_comment": "Before changing anything, see https://github.com/Patbox/StyledNicknames#configuration",
   "allowByDefault": true,
-  "nicknameFormat": "#${nickname}",
+  "nicknameFormat": "${nickname}",
   "nicknameFormatColor": "${nickname}",
   "maxLength": 48,
   "changeDisplayName": true,
-  "changePlayerListName": false,
+  "changePlayerListName": true,
   "allowLegacyFormatting": false,
   "nicknameChangedMessage": "Your nickname has been changed to ${nickname}",
   "nicknameResetMessage": "Your nickname has been removed!",
@@ -40,6 +40,6 @@
     "dark_aqua": true
   },
   "tooLongMessage": "This nickname is too long!",
-  "allowSpacesInNicknames": false,
+  "allowSpacesInNicknames": true,
   "nicknameCantContainSpacesMessage": "Nickname can't contain spaces!"
 }
